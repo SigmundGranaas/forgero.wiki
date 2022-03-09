@@ -40,4 +40,4 @@ Recipe is essentially the same as all other heads. I should find a way to genera
 Estimated time for creating the axe - 2.5 hours
 
 Takaways:
-I need a system for automating the process of adding tags and translations. The combination of materials is what makes the process very error prone. Adding all of the enums etc is quite necessary to register everything in the system
+I need a system for automating the process of adding tags and translations. The combination of materials is what makes the process very error prone. Adding all of the enums etc is quite necessary to register everything in the system. Registering models, textures and recipes is also manual and will have to be improved if I want to make this process more user-friendly.
