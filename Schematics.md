@@ -1,0 +1,2 @@
+# Schematic Documentation
+Schematics are data-driven in Forgero. This means that all properties of schematics, and the tools they produce can be edited in the data files. Schematics can be added as well as removed, by creating or deleting the appropriate files.
