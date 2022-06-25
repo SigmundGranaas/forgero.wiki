@@ -8,39 +8,44 @@ All resources share some common attributes and functionality. These attributes a
 ##### name
 The name of a resource is unique for its type, and is used as an identifier for this resource. Resources with the same name will be handled according to their priority. Required.
 
-``"name": "Acacia",``
+`"name": "Acacia",`
 
 ##### Dependencies
 Dependencies is a list of mod Id's required for this resource to be loaded. If this requirement is not satisfied during the build of this resource, it will be discarded. This property defaults to Minecraft and Forgero. Optional.
 
-``"dependencies": [
+```
+"dependencies": [
     "mythicmetals"
-  ],``
+  ],
+```
 
 ##### parent
 All resources can form parent/child relationships. This allows resources to inherit all resources from others, and override them where necessary. This makes it possible to create much smaller resource files by delegating a lot of the required properties to the parent file.  Default to nothing.
 
-``{
+```
+{
   "name": "binding",
   "parent": "root_binding",
   "unique": true
-}``
+}
+```
 
 ##### Resource type
 All resources can also annotate their own types. Not necessary right now, but might be useful if resources are bundled in the same folder.
 
-``"resource_type": "SCHEMATIC",``
+`"resource_type": "SCHEMATIC",`
 
 
 ##### Abstract resource
 If a resource is created to only be used as a parent, and not create a independent resource, this attribute must be set to true. Defaults to false.
 
-``"abstract_resource": true,``
+`"abstract_resource": true,`
 
 ##### Properties
 All data resources are designed to carry unique properties. Which allows all resources to include properties at the root of the resource files. Default to nothing. 
 
-``"properties": {
+```
+"properties": {
     "passive:": [],
     "active": [],
     "attributes": [
@@ -57,7 +62,8 @@ All data resources are designed to carry unique properties. Which allows all res
         "value": 2.0
       }
     ]
-  }``
+  }
+```
 
 To see documentation regarding properties see: [Properties](https://github.com/SigmundGranaas/forgero/wiki/Properties)
 
