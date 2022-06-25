@@ -8,7 +8,7 @@ All resources share some common attributes and functionality. These attributes a
 ##### name
 The name of a resource is unique for its type, and is used as an identifier for this resource. Resources with the same name will be handled according to their priority. Required.
 
-```"name": "Acacia",```
+``"name": "Acacia",``
 
 ##### Dependencies
 Dependencies is a list of mod Id's required for this resource to be loaded. If this requirement is not satisfied during the build of this resource, it will be discarded. This property defaults to Minecraft and Forgero. Optional.
