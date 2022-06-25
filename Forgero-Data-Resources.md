@@ -13,34 +13,34 @@ The name of a resource is unique for its type, and is used as an identifier for 
 ##### Dependencies
 Dependencies is a list of mod Id's required for this resource to be loaded. If this requirement is not satisfied during the build of this resource, it will be discarded. This property defaults to Minecraft and Forgero. Optional.
 
-```"dependencies": [
+``"dependencies": [
     "mythicmetals"
-  ],```
+  ],``
 
 ##### parent
 All resources can form parent/child relationships. This allows resources to inherit all resources from others, and override them where necessary. This makes it possible to create much smaller resource files by delegating a lot of the required properties to the parent file.  Default to nothing.
 
-```{
+``{
   "name": "binding",
   "parent": "root_binding",
   "unique": true
-}```
+}``
 
 ##### Resource type
 All resources can also annotate their own types. Not necessary right now, but might be useful if resources are bundled in the same folder.
 
-```"resource_type": "SCHEMATIC",```
+``"resource_type": "SCHEMATIC",``
 
 
 ##### Abstract resource
 If a resource is created to only be used as a parent, and not create a independent resource, this attribute must be set to true. Defaults to false.
 
-```"abstract_resource": true,```
+``"abstract_resource": true,``
 
 ##### Properties
 All data resources are designed to carry unique properties. Which allows all resources to include properties at the root of the resource files. Default to nothing. 
 
-```"properties": {
+``"properties": {
     "passive:": [],
     "active": [],
     "attributes": [
@@ -57,7 +57,7 @@ All data resources are designed to carry unique properties. Which allows all res
         "value": 2.0
       }
     ]
-  }```
+  }``
 
 To see documentation regarding properties see: [Properties](https://github.com/SigmundGranaas/forgero/wiki/Properties)
 
@@ -70,17 +70,17 @@ Schematics have unique properties to help them better describe unique tool parts
 
 ##### type
 Refers to the tool part type. Can either be head, binding or handle. Required.
-```"type": "HEAD",```
+``"type": "HEAD",``
 
 ##### Head type
 If the type is head, it also needs to describe which head type it is. Can either be pickaxe, hoe, shovel, sword or axe.
 Required if type is head.
-```"toolType": "SWORD",```
+``"toolType": "SWORD",``
 
 
 ##### Material count
 Sets how many of a resource is required to create a tool part from a schematic. Default to 1.
-```"materialCount": 2,```
+``"materialCount": 2,``
 
 ##### Models
 The model property specifies an array of which models the tool part should use. To reduce the amount of textures having to be maintained, schematics can refer to individual textures and reuse them across schematics. Each model object contains an Id, and a texture for every model type. Primary, secondary, and gem. Toolparts that are used for multiple types of tools, have very big models attribute, as different models apply to different scenarios. Head schematics has a slim model attribute. Required.
@@ -88,7 +88,7 @@ The model property specifies an array of which models the tool part should use. 
 Template textures are stored under assets/forgero/templates/textures
 
 knife:
-```"models": [
+``"models": [
     {
       "id": "DEFAULT",
       "model": {
@@ -97,11 +97,11 @@ knife:
         "gem": "knifehead_gem"
       }
     }
-  ],```
+  ],``
 
 Binding:
 
-```"models": [
+``"models": [
     {
       "id": "DEFAULT",
       "model": {
@@ -150,7 +150,7 @@ Binding:
         "gem": "hoe_binding_gem"
       }
     }
-  ],```
+  ],``
 
 ### materials 
 Materials provide a lot of the primary stats of a tool, like mining speed, rarity and durability as well as which colours should be used to create the tool. There are two types of materials, primary and secondary. Materials are the primary ingredient when creating tool parts.
@@ -168,7 +168,7 @@ To create textures, the modeling system uses existing textures to create a colou
 
 Premade palettes are stored under assets/forgero/templates/materials
 
-```"palette": {
+``"palette": {
     "name": "acacia",
     "include": [
       "minecraft:textures/item/acacia_boat.png"
@@ -176,21 +176,21 @@ Premade palettes are stored under assets/forgero/templates/materials
     "exclude": [
       "minecraft:textures/item/oak_boat.png"
     ]
-  },```
+  },``
 
 ##### Ingredient
 The ingredient property describes which item/tag should be used when crafting tool parts with this materials. Also used as the repair ingredient. Required.
 
-```"ingredient": {
+``"ingredient": {
     "item": "minecraft:acacia_planks"
-  },```
+  },``
 
 #### primary materials
 Primary materials provide the bulk stats for a tool part, as well as the primary cost of creating the tool part. 
 
 The primary material attribute only has a property attribute which describes properties which should only be applied when this material is applied as a primary material
 
-```"primary": {
+``"primary": {
     "properties": {
       "attributes": [
         {
@@ -245,12 +245,12 @@ The primary material attribute only has a property attribute which describes pro
       "passive": [],
       "active": []
     }
-  },```
+  },``
 
 #### secondary materials 
 The secondary material attribute only has a property attribute which describes properties which should only be applied when this material is applied as a secondary material
 
-```"secondary": {
+``"secondary": {
     "properties": {
       "attributes": [
         {
@@ -275,7 +275,7 @@ The secondary material attribute only has a property attribute which describes p
       "passive": [],
       "active": []
     }
-  }```
+  }``
 
 ### Gems
 Gems are a unique way of upgrading tools beyond their initial creation. Gems are designed to be levelable by combining gems of the same level in the smithing table. Gems hold unique properties which will be multiplied by their level. This means that each time a gem is leveled it's properties are made stronger.
@@ -287,22 +287,22 @@ Gems have a few unique attributes:
 ##### palette
 Same as materials, but chooses the palette for how gems will look when applied to a tool.
 
-```"palette": {
+``"palette": {
     "name": "stone",
     "include": [
       "minecraft:textures/block/diamond_block.png"
     ],
     "exclude": [
     ]
-  },```
+  },``
 
 ##### placement
 An array of Tool part types, which describe where a gem can be applied.
 
-```"placement": [
+``"placement": [
     "HEAD",
     "BINDING"
-  ],```
+  ],``
 
 ### Tool parts
 Coming...
