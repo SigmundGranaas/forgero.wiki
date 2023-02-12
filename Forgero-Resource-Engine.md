@@ -1,0 +1,1 @@
+Forgero at its core is a resource processing and management system. It reads data, expands resources, and build new items based on these resources. This system is designed to be driven entirely by the data you provide. By default, forgero comes with three data modules: Forgero Vanilla, Forgero Extended and Forgero Compat. These modules are designed to 
