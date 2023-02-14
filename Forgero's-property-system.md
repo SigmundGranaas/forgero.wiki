@@ -24,10 +24,10 @@ TLDR; Attributes with this annotation will be calculated together and transforme
 
 ```
 {
-        "type": "MINING_SPEED",
-        "order": "COMPOSITE",
-        "operation": "ADDITION",
-        "value": 5
+   "type": "MINING_SPEED",
+   "order": "COMPOSITE",
+   "operation": "ADDITION",
+   "value": 5
 }
 ```
 Material \
@@ -35,10 +35,10 @@ Material \
 Schematic /
 ```
  {
-        "type": "MINING_SPEED",
-        "order": "COMPOSITE",
-        "operation": "MULTIPLICATION",
-        "value": 1.5
+    "type": "MINING_SPEED",
+    "order": "COMPOSITE",
+    "operation": "MULTIPLICATION",
+    "value": 1.5
  }
 ```
 
@@ -89,13 +89,15 @@ Default iron material:
 In this case, the iron pickaxe head which is a composite of these reosurces, would have a calculated mining speed of 6, because the scaler is only 1. The vanilla schematics normally use a scaling of 1, as this value should be the one that is the closest to the vanilla counterpart. When composite attributes have been calculated, they will be transformed to another attribute, which will be passed untouched to the top where it is needed. 
 
 Resulting attribute:
- ```{
-        "type": "MINING_SPEED",
-        "order": "BASE",
-        "operation": "ADDITION",
-        "category": "PASS",
-        "value": 6
-```},
+ ```
+{
+   "type": "MINING_SPEED",
+   "order": "BASE",
+   "operation": "ADDITION",
+   "category": "PASS",
+   "value": 6
+}
+```
 
 
 ### Categories
