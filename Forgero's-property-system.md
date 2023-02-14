@@ -12,7 +12,91 @@ Attributes can be calculated individually, but often needs to be pooled together
 ### Attribute applications
 There are several different ways we need to produce attributes, there are base stats for parts, stats applied from upgrading a part with a material, upgrading a part with another part and displaying stats that will not only be present on a resource. To give more context on this issue, take this scenario: 
 
-Which attributes from Iron should be present when combined with a pickaxe schematic, and which attributes should be present when upgrading the same pickaxe head with iron?
+Which attributes from Iron should be present when combined with a pickaxe schematic, and which attributes should be present when upgrading the same pickaxe head with iron? 
+
+Ideally we want the attributes from combining a schematic and a material to be different from simply upgrading something with a material, as we would want something different to happen when crafting with a material and when we upgrade with a material. Forgero solves this by using different contexts for which attributes to apply in different situations.
+
+#### Composite
+```
+"order": "COMPOSITE",
+```
+TLDR; Attributes with this annotation will be calculated together and transformed when passed to the next state in the line. 
+
+```
+{
+        "type": "MINING_SPEED",
+        "order": "COMPOSITE",
+        "operation": "ADDITION",
+        "value": 5
+}
+```
+Material \
+            Part -> Tool: Mining speed 7.5
+Schematic /
+```
+ {
+        "type": "MINING_SPEED",
+        "order": "COMPOSITE",
+        "operation": "MULTIPLICATION",
+        "value": 1.5
+ }
+```
+
+Composites are elements that are composed/constructed of other elements. Being a composite means that it is entirely reliant on what it is made of to have any kind of value. Parts made from schematics and materials, as well as tools are good examples of composites, as their stats, name and properties are entirely dependent on what is is made of. Materials and schematics are not composites, as their properties/state has clearly been defined in the configuration, and they are not supposed to be able to be changed by the player. In the future, some composite materials might be introduced in extension packs.
+
+Composites are very special in Forgero, as it is the mechanism that allows it to scale without requiring exhaustive resource implementations. You define the unique parts, and Forgero figures out how they should be combined together.
+
+As composites usually form the base of a part, it is logical to assume that this is where the attributes with the biggest impact will be calculated. When calculating the attributes of a composite, attributes annotated with `"COMPOSITE"` will be calculated with other composite attributes and transformed. It is important to mention that there needs to be at least 2 composite attributes available for it to be calculated. They are meant to complement each other.
+
+##### Convention
+Composite attributes are normally referred to as the base attributes of parts. This normally consists of a base and a multiplier. It is normal for the material to have a base stat, and a schematic to have the multiplier. This makes it easy to scale a multiplier with better schematics, as well as keep the values for the material close to the material properties from minecraft. 
+
+Default pickaxe head schematic:
+```
+{
+   "type": "PICKAXE_HEAD_SCHEMATIC",
+   "name": "pickaxe_head",
+   "properties": {
+      Attributes: [
+      {
+        "type": "MINING_SPEED",
+        "order": "COMPOSITE",
+        "operation": "MULTIPLICATION",
+        "value": 1
+      }
+      ]
+   }
+}
+```
+
+Default iron material:
+```
+{
+   "type": "METAL",
+   "name": "iron",
+   "properties": {
+      Attributes: [
+       {
+        "type": "MINING_SPEED",
+        "order": "COMPOSITE",
+        "operation": "ADDITION",
+        "value": 6
+      },
+      ]
+   }
+}
+```
+In this case, the iron pickaxe head which is a composite of these reosurces, would have a calculated mining speed of 6, because the scaler is only 1. The vanilla schematics normally use a scaling of 1, as this value should be the one that is the closest to the vanilla counterpart. When composite attributes have been calculated, they will be transformed to another attribute, which will be passed untouched to the top where it is needed. 
+
+Resulting attribute:
+ ```{
+        "type": "MINING_SPEED",
+        "order": "BASE",
+        "operation": "ADDITION",
+        "category": "PASS",
+        "value": 6
+```},
+
 
 ### Categories
 
