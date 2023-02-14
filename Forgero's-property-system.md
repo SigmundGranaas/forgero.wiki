@@ -20,8 +20,9 @@ Ideally we want the attributes from combining a schematic and a material to be d
 ```
 "order": "COMPOSITE",
 ```
-TLDR; Attributes with this annotation will be calculated together and transformed when passed to the next state in the line. 
+##### TLDR; Attributes with this annotation will be calculated together and transformed when passed to the next state in the line. 
 
+Material
 ```
 {
    "type": "MINING_SPEED",
@@ -30,9 +31,7 @@ TLDR; Attributes with this annotation will be calculated together and transforme
    "value": 5
 }
 ```
-Material \
-            Part -> Tool: Mining speed 7.5
-Schematic /
+Schematic
 ```
  {
     "type": "MINING_SPEED",
