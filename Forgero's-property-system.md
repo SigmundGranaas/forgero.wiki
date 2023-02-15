@@ -290,5 +290,31 @@ public static class Attribute {
 ```
 
 ## Features
+Features are more advanced properties and have no general rules for how to be handled. Generally they are queried at different points in the system, and managed by dedicated handlers. Examples of this are the LumaHandler, which looks for features with the "EMMISIVE" type, and uses its value to calculate the light level that should be emitted. Features are generally separated by their "TYPE" field, and then it's up to the handler to make sense of the available objects and their data. Not all features need to provide any specific data, they only needs to be present, like the "GOLDEN" feature, which prevents piglins from attacking you when present.
 
 ### Data format
+Features use a general data formats with a variety of fields available for adding properties. A bigger file with lots of data available was done for ease of access and to make it easier to add new Features.
+
+```
+public static class Feature {
+    public int priority = 0;
+    public String id = Identifiers.EMPTY_IDENTIFIER;
+    public String type;
+    public String name;
+    public float value;
+    public int level;
+    public List<String> tags;
+    public BreakingDirection direction;
+    public String[] pattern;
+    public String description;
+}
+```
+
+### Available features
+
+#### Vein mining
+
+#### Pattern mining
+
+
+
