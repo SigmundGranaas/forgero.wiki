@@ -311,10 +311,30 @@ public static class Feature {
 ```
 
 ### Available features
+There are numerous available features which are supported in Forgero. Here's a list as well as how they work.
 
 #### Vein mining
 
 #### Pattern mining
+
+#### Magnetic
+
+#### Emissive
+
+#### Golden
+
+#### Unbreakable
+
+#### Soul reaping
+
+#### Soul binding
+
+#### Undying
+
+#### Luck (Might be moved to attributes)
+
+#### Effectiveness
+
 
 
 
