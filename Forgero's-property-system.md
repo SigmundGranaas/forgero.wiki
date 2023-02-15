@@ -259,6 +259,7 @@ The Type target accepts any know Forgero type, and matches it with the listed ta
 
 Conditions can also be used to target specific entities like this.
 
+```
 {
    "type": "ATTACK_DAMAGE",
    "order": "BASE",
@@ -270,11 +271,23 @@ Conditions can also be used to target specific entities like this.
          "minecraft:pig"
       ]
    }
- }
+}
 ```
 
 ### Data format
-
+This is what attribute data in converted to internally.
+```
+public static class Attribute {
+    public int priority = 0;
+    public String id = Identifiers.EMPTY_IDENTIFIER;
+    public String type;
+    public CalculationOrder order;
+    public NumericOperation operation;
+    public float value;
+    public PropertyPojo.Condition condition;
+    public Category category;
+}
+```
 
 ## Features
 
