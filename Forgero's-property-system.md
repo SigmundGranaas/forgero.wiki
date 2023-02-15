@@ -117,8 +117,37 @@ will be calculated like this:
 (ADDITION + ADDITION + ADDITION) * MULTIPLICATION * MULTIPLICATION
 
 #### Convention
-There were originally 4 available operations: ADDITION, SUBTRACTION, MULTIPLICATION and DIVISION, but it was slimmed down to make the attributes easier to write. You are therefore encouraged to use negative value with the ADDITION operator to subtract values.
+There were originally 4 available operations: ADDITION, SUBTRACTION, MULTIPLICATION and DIVISION, but it was slimmed down to make the attributes easier to write. You are therefore encouraged to use negative value with the ADDITION operator to subtract values, as well as values between 0-1 to do division.
 
+#### Examples
+Reducing the base attack speed by 10%
+```
+{
+   "type": "ATTACK_DAMAGE",
+   "order": "BASE",
+   "operation": "MULTIPLICATION",
+   "value": "0.90",
+}
+```
+Adding 2 to base mining speed
+```
+{
+   "type": "MINING_SPEED",
+   "order": "BASE",
+   "operation": "ADDITION",
+   "value": "2",
+}
+```
+
+Subtracting 2 from base mining speed
+```
+{
+   "type": "MINING_SPEED",
+   "order": "BASE",
+   "operation": "ADDITION",
+   "value": "-2",
+}
+```
 
 ### Order
 
