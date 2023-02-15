@@ -21,7 +21,7 @@ Ideally we want the attributes from combining a schematic and a material to be d
 "order": "COMPOSITE",
 ```
 ##### TLDR
-Attributes with this annotation will be calculated together and transformed when passed to the next state in the line. 
+Attributes with this annotation will be calculated together and transformed when passed to the next state in the line. Very useful for combining materials and schematic properties as base * multiplier into base attributes for a part.
 
 Material
 ```
