@@ -217,6 +217,23 @@ Subtracting 2 from base mining speed
 ```
 
 ### Order
+`"order": "BASE"`
+
+To give more control over how attributes will be calculated, Forgero give you the option to place attributes into different orders. This ensures that your attributes can be calculated in the way you envisions.
+
+The available orders are: BASE, MIDDLE, END.
+Each order calculates it's attributes down to a single number before moving to the next order. The most used order is the base. it is not very often needed to specify higher orders unless you want to apply an attribute in a very specific way.
+
+#### Example
+This is how attributes will be ordered and calculated:
+
+Base: [MULTIPLICATION, ADDITION, ADDITION], MIDDLE: [MULTIPLICATION], END: [ADDITION, MULTIPLICATION]
+
+Sorted:
+Base: [ADDITION, ADDITION, MULTIPLICATION], MIDDLE: [MULTIPLICATION], END: [ADDITION, MULTIPLICATION]
+
+Beginning calculation: ([] brackets signal the scoped attributes inside an order)
+[END: ([Middle: ([Base: ((ADDITION + ADDITION) * MULTIPLICATION)] * MULTIPLICATION)] + ADDITION) * MULTIPLICATION] = RESULT
 
 ### Special case target
 
