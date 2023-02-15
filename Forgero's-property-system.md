@@ -101,16 +101,30 @@ Resulting attribute:
    "value": 6
 }
 ```
+#### Upgrades
 
 
 ### Categories
 
+### Id and overrides
+
 ### Operations
+`"operation": "MULTIPLICATION | ADDITION"`
+There are 2 numeric operations available in the attribute format. As expected they either multiply or add to another value. All operations are handled in a specific order, they are sorted by addition -> multiplication. This means that a chain of attributes like this:
+
+[ADDITION, MULTIPLICATION, ADDITION, ADDITION, MULTIPLICATION]
+will be calculated like this:
+(ADDITION + ADDITION + ADDITION) * MULTIPLICATION * MULTIPLICATION
+
+#### Convention
+There were originally 4 available operations: ADDITION, SUBTRACTION, MULTIPLICATION and DIVISION, but it was slimmed down to make the attributes easier to write. You are therefore encouraged to use negative value with the ADDITION operator to subtract values.
+
+
+### Order
 
 ### Special case target
 
 ### Data format
-
 
 
 ## Features
