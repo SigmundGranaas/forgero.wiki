@@ -139,10 +139,35 @@ Sometimes you want to apply the same attribute regardless of which category the 
 ```
 The type of the slot is the only limiting factor when it comes to what can be placed in the slot, which makes it possible to also put other parts into slots. This makes it possible to add guards to swords, place pommels into handles, and eventually, do multi-head tool heads. This complicates the attributes, as parts are generally composed of materials and schematics, as opposed to just plain attributes when using materials in slots. Because parts generally have a specific targeted use, their attributes are usually(Hopefully!) designed in a way that would make sense when applied to a slot. Pommels and guards are intended to be places into slots, so the sword guard schematic multipliers only apply stats that would make sense for a sword guard. Composite attributes are therefore given the PASS tag in to category field, to signal that the slot should apply that attribute regardless of any category the slot had. This is done automatically, so you don't need to define anything to make this work.
 
-### Categories
+### Id, parents and overrides
+Because it is possible to create abstract parent-child relations in your resources, you can create templates that you wish other resources to use. This can make it easier to create baseline stats for similar types of resources, materials and schematics. Metals, stones and woods use this extensively to create similar materials with unique characteristics. To make it possible to create unique unique materials, some stats will have to be overridden by child resources. By annotating a attribute with an id, you make it possible to override this attribute by any other resource that inherit from this resource.
 
+Abstract resources define base attributes that can be overridden like this:
+```
+{
+   "id": "wood-attack-damage-composite-base",
+   "type": "ATTACK_DAMAGE",
+   "order": "COMPOSITE",
+   "operation": "ADDITION",
+   "value": 2.0
+}
+```
+Overriding attributes in child resources can be done like this:
+```
+{
+   "id": "wood-attack-damage-composite-base",
+   "type": "ATTACK_DAMAGE",
+   "order": "COMPOSITE",
+   "operation": "ADDITION",
+   "value": 4.0
+}
+```
+This example would ensure that the original attack damage attribute with a value of 2, will be replaced by a new one with a value of 4.
 
-### Id and overrides
+Resources with a parent will inherit ALL attributes from the parent, so plenty of overrides will be needed if you want to customize resources to be completely different from their parent.
+
+The general convention for naming id's is like this `parent_resource_name-attribute_type-category/composite`.
+
 
 ### Operations
 `"operation": "MULTIPLICATION | ADDITION"`
