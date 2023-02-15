@@ -166,7 +166,7 @@ This example would ensure that the original attack damage attribute with a value
 
 Resources with a parent will inherit ALL attributes from the parent, so plenty of overrides will be needed if you want to customize resources to be completely different from their parent.
 
-The general convention for naming id's is like this `parent_resource_name-attribute_type-category/composite`.
+The general convention for naming id's is like this `"id": "parent_resource_name-attribute_type-category/composite"`.
 
 
 ### Operations
