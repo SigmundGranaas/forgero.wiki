@@ -311,7 +311,7 @@ public static class Feature {
 ```
 
 ### Available features
-There are numerous available features which are supported in Forgero. Here's a list as well as how they work.
+There are numerous available features which are supported in Forgero. Here's a list as well as how they work. (COMING SOON TO A WIKI NEAR YOU)
 
 #### Vein mining
 
