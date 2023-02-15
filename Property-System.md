@@ -1,4 +1,4 @@
-# Forgero property system
+# Property system
 Forgero's property system makes it possible to attach properties to parts and resources that can be combined to affect a tool in many different ways. There are no limitations imposed by the system for which properties can be embedded into which resources. If a property is present on a tool or a part, Forgero will try to make it work to the best of its abilities. The authors of the Forgero packages are encouraged to follow conventions for where properties are best suited, to make content more predictable and to make it easier to maintain and support content from different packages.
 
 ## Attributes & Features
