@@ -331,7 +331,8 @@ There are numerous available features which are supported in Forgero. Here's a l
 
 #### Undying
 
-#### Luck (Might be moved to attributes)
+#### Luck 
+(Might be moved to attributes)
 
 #### Effectiveness
 
