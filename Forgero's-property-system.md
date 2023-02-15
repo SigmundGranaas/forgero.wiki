@@ -235,7 +235,43 @@ Base: [ADDITION, ADDITION, MULTIPLICATION], MIDDLE: [MULTIPLICATION], END: [ADDI
 Beginning calculation: ([] brackets signal the scoped attributes inside an order)
 [END: ([Middle: ([Base: ((ADDITION + ADDITION) * MULTIPLICATION)] * MULTIPLICATION)] + ADDITION) * MULTIPLICATION] = RESULT
 
-### Special case target
+### Conditional attributes
+The attribute property also have another powerful field, the condition field. Conditions are used when attributes should only be applied in special cases. These can be: interacting with blocks, entities or checking basic data available on the tool.
+
+Conditions are composed of a target, and a set of tags. The target is the type of condition you want to check, and the tag is a list of accepted values. The currently available targets are: TYPE, ENTITY and BLOCK. 
+
+The Type target accepts any know Forgero type, and matches it with the listed tags. When fetching all of the stats for a tool, the types of every tool, part and component will be added to a list which can be used for comparison in the condition field.
+```
+{
+   "type": "ATTACK_SPEED",
+   "order": "COMPOSITE",
+   "operation": "ADDITION",
+   "value": -1,
+   "condition": {
+      "target": "TYPE",
+      "tag": [
+         "HANDLE"
+      ]
+   }
+ }
+```
+
+
+Conditions can also be used to target specific entities like this.
+
+{
+   "type": "ATTACK_DAMAGE",
+   "order": "BASE",
+   "operation": "ADDITION",
+   "value": 5,
+   "condition": {
+      "target": "ENTITY",
+      "tag": [
+         "minecraft:pig"
+      ]
+   }
+ }
+```
 
 ### Data format
 
