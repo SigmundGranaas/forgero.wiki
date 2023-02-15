@@ -9,6 +9,15 @@ Features are additional properties you wish to attach to a resource that can't b
 ## Attributes
 Attributes can be calculated individually, but often needs to be pooled together with other attributes to produce meaningful values. Earlier versions of Forgero relied on having attributes match 1:1 with Minecraft own attributes, but have changed implementations to allow attributes to be affected by other attributes. This means that calculating an Attack speed attribute, can be affected by the weight of a tool(WHEN WEIGHT IS IMPLEMENTED SOONISH), but this is dependent on the handler that calculates the attack speed attribute.
 
+### Available attributes
+
+#### Rarity
+Attribute for keeping track the value of any given resource. Often used to decide where different components should be spawned in the world, as well as a measure of how good your part/tool is.
+
+#### Durability | Attack damage | Mining speed | Attack damage | Mining level
+Exactly the same as in Minecraft
+
+
 ### Attribute applications
 There are several different ways we need to produce attributes, there are base stats for parts, stats applied from upgrading a part with a material, upgrading a part with another part and displaying stats that will not only be present on a resource. To give more context on this issue, take this scenario: 
 
