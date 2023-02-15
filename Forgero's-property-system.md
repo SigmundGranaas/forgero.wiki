@@ -113,7 +113,9 @@ Resulting attribute:
 There are 2 numeric operations available in the attribute format. As expected they either multiply or add to another value. All operations are handled in a specific order, they are sorted by addition -> multiplication. This means that a chain of attributes like this:
 
 [ADDITION, MULTIPLICATION, ADDITION, ADDITION, MULTIPLICATION]
+
 will be calculated like this:
+
 (ADDITION + ADDITION + ADDITION) * MULTIPLICATION * MULTIPLICATION
 
 #### Convention
