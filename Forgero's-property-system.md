@@ -23,7 +23,7 @@ Ideally we want the attributes from combining a schematic and a material to be d
 ##### TLDR
 Attributes with this annotation will be calculated together and transformed when passed to the next state in the line. Very useful for combining materials and schematic properties as base * multiplier into base attributes for a part.
 
-Material
+**Material**
 ```
 {
    "type": "MINING_SPEED",
@@ -32,7 +32,7 @@ Material
    "value": 5
 }
 ```
-Schematic
+**Schematic**
 ```
  {
     "type": "MINING_SPEED",
@@ -41,6 +41,9 @@ Schematic
     "value": 1.5
  }
 ```
+**Result: MINING_SPEED -> 7.5**
+
+
 
 Composites are elements that are composed/constructed of other elements. Being a composite means that it is entirely reliant on what it is made of to have any kind of value. Parts made from schematics and materials, as well as tools are good examples of composites, as their stats, name and properties are entirely dependent on what is is made of. Materials and schematics are not composites, as their properties/state has clearly been defined in the configuration, and they are not supposed to be able to be changed by the player. In the future, some composite materials might be introduced in extension packs.
 
