@@ -102,9 +102,45 @@ Resulting attribute:
 }
 ```
 #### Upgrades
+Upgrade attribute only applies when dealing with states that can be put into slots. Slots have a category by default, that will try to limit which types of attributes will be extracted from resources in a specific slot.
 
+The available categories are: Offensive, Defensive and Utility.
+All slots needs a category, so this field is important. When defining attributes on materials, the category specified on the attribute will decide if the attribute will be used when the material is in a slot.
+
+In this example, 300 durability will be added to the base when the resource containing this attribute is placed in a slot with the utility category. Attributes annotated with: UTILITY, OFFENSIVE, DEFENSIVE, PASS or ALL, will be used when fetching attributes from stuff placed in upgrade slots.
+```
+{
+   "type": "DURABILITY",
+   "order": "BASE",
+   "operation": "ADDITION",
+   "category": "UTILITY",
+   "value": 300
+}
+```
+In some cases materials are placed into slots where they should not work very well. Using leather as reinforcement on a sword blade might be a bad idea, so the attributes should reflect this.
+```
+{
+   "type": "ATTACK_DAMAGE",
+   "order": "BASE",
+   "operation": "ADDITION",
+   "category": "OFFENSIVE",
+   "value": -1
+}
+```
+Sometimes you want to apply the same attribute regardless of which category the slot is. Then you can use the "ALL" category, which will apply this to all slot types.
+```
+{
+   "type": "RARITY",
+   "order": "BASE",
+   "operation": "ADDITION",
+   "category": "ALL",
+   "value": 15
+}
+```
+The type of the slot is the only limiting factor when it comes to what can be placed in the slot, which makes it possible to also put other parts into slots. This makes it possible to add guards to swords, place pommels into handles, and eventually, do multi-head tool heads. This complicates the attributes, as parts are generally composed of materials and schematics, as opposed to just plain attributes when using materials in slots. Because parts generally have a specific targeted use, their attributes are usually(Hopefully!) designed in a way that would make sense when applied to a slot. Pommels and guards are intended to be places into slots, so the sword guard schematic multipliers only apply stats that would make sense for a sword guard. Composite attributes are therefore given the PASS tag in to category field, to signal that the slot should apply that attribute regardless of any category the slot had. This is done automatically, so you don't need to define anything to make this work.
 
 ### Categories
+
 
 ### Id and overrides
 
