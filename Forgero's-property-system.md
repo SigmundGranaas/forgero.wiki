@@ -44,7 +44,6 @@ Attributes with this annotation will be calculated together and transformed when
 **Result: MINING_SPEED -> 7.5**
 
 
-
 Composites are elements that are composed/constructed of other elements. Being a composite means that it is entirely reliant on what it is made of to have any kind of value. Parts made from schematics and materials, as well as tools are good examples of composites, as their stats, name and properties are entirely dependent on what is is made of. Materials and schematics are not composites, as their properties/state has clearly been defined in the configuration, and they are not supposed to be able to be changed by the player. In the future, some composite materials might be introduced in extension packs.
 
 Composites are very special in Forgero, as it is the mechanism that allows it to scale without requiring exhaustive resource implementations. You define the unique parts, and Forgero figures out how they should be combined together.
@@ -102,6 +101,8 @@ Resulting attribute:
 }
 ```
 #### Upgrades
+`"category": "OFFENSIVE"`
+
 Upgrade attribute only applies when dealing with states that can be put into slots. Slots have a category by default, that will try to limit which types of attributes will be extracted from resources in a specific slot.
 
 The available categories are: Offensive, Defensive and Utility.
@@ -140,6 +141,8 @@ Sometimes you want to apply the same attribute regardless of which category the 
 The type of the slot is the only limiting factor when it comes to what can be placed in the slot, which makes it possible to also put other parts into slots. This makes it possible to add guards to swords, place pommels into handles, and eventually, do multi-head tool heads. This complicates the attributes, as parts are generally composed of materials and schematics, as opposed to just plain attributes when using materials in slots. Because parts generally have a specific targeted use, their attributes are usually(Hopefully!) designed in a way that would make sense when applied to a slot. Pommels and guards are intended to be places into slots, so the sword guard schematic multipliers only apply stats that would make sense for a sword guard. Composite attributes are therefore given the PASS tag in to category field, to signal that the slot should apply that attribute regardless of any category the slot had. This is done automatically, so you don't need to define anything to make this work.
 
 ### Id, parents and overrides
+`"id": "wood-attack-damage-composite-base"`
+
 Because it is possible to create abstract parent-child relations in your resources, you can create templates that you wish other resources to use. This can make it easier to create baseline stats for similar types of resources, materials and schematics. Metals, stones and woods use this extensively to create similar materials with unique characteristics. To make it possible to create unique unique materials, some stats will have to be overridden by child resources. By annotating a attribute with an id, you make it possible to override this attribute by any other resource that inherit from this resource.
 
 Abstract resources define base attributes that can be overridden like this:
@@ -171,6 +174,7 @@ The general convention for naming id's is like this `"id": "parent_resource_name
 
 ### Operations
 `"operation": "MULTIPLICATION | ADDITION"`
+
 There are 2 numeric operations available in the attribute format. As expected they either multiply or add to another value. All operations are handled in a specific order, they are sorted by addition -> multiplication. This means that a chain of attributes like this:
 
 [ADDITION, MULTIPLICATION, ADDITION, ADDITION, MULTIPLICATION]
