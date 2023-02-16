@@ -149,6 +149,22 @@ Sometimes you want to apply the same attribute regardless of which category the 
 ```
 The type of the slot is the only limiting factor when it comes to what can be placed in the slot, which makes it possible to also put other parts into slots. This makes it possible to add guards to swords, place pommels into handles, and eventually, do multi-head tool heads. This complicates the attributes, as parts are generally composed of materials and schematics, as opposed to just plain attributes when using materials in slots. Because parts generally have a specific targeted use, their attributes are usually(Hopefully!) designed in a way that would make sense when applied to a slot. Pommels and guards are intended to be places into slots, so the sword guard schematic multipliers only apply stats that would make sense for a sword guard. Composite attributes are therefore given the PASS tag in to category field, to signal that the slot should apply that attribute regardless of any category the slot had. This is done automatically, so you don't need to define anything to make this work.
 
+#### Local
+
+Attributes defined as local attributes will only ever be evaluated on the resource it originates from. This is important when you don't want values to be up to higher components. An example of this is how rarity is defined locally on schematics to aid the loot system in deciding where these schematics should be placed.
+
+```
+{
+  "type": "RARITY",
+  "order": "BASE",
+  "category": "LOCAL",
+  "operation": "ADDITION",
+  "value": 66
+},
+```
+This will result in the rarity of a resource being 66 when queried alone, but this value will be ignored when fetching attributes for components that depend on this resource.
+
+
 ### Id, parents and overrides
 `"id": "wood-attack-damage-composite-base"`
 
