@@ -59,8 +59,41 @@ Included schematics:
 * Sword guard
 * Pommel (Might be moved to forgero-extended)
 
-
 ## Forgero Extended
+The extended package contains new content that is new to Minecraft. This can be new materials, new parts, and trinkets that aim to bring new functionality to equipment, as well as new way to upgrade your tools. This pack is intended to expand on the vanilla experience without going too crazy.
 
+### Included packages:
+Ancient relics:
+* New unique non-generated parts
+
+Axe additions:
+* Models and schematics for new axe types
+* Vein/pattern mining axes
+
+Forgero extended:
+* New handle and binding schematics
+
+Forgero trinkets:
+* New upgradeable gems
+* New totems
+
+Hoe additions:
+* new Hoe head schematics
+* Vein mining hoes
+
+Pickaxe additions:
+* New Pickaxe head schematics
+* Vein mining variants
+
+Shovel additions:
+* New shovel schematics
+* Vein mining variants
+
+Sword additions:
+* New sword schematics
+* Daggers, short sword, katanas...
+
+
+### Included content:
 
 ## Forgero Compat
