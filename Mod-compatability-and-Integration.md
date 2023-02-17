@@ -1,5 +1,8 @@
-## Content integration
+Forgero is generally compatible with most mods out the, as it does not try to mess with vanilla behaviour by default. Forgero tries to keep the changes made to the minecraft codebase only applicable to content added by Forgero.
 
+If you find issues with other mods when using Forgero, please open an issue here on Github! Forgero aims to be compatible with just about everything.
+
+## Content integration
 ### Mythic Metals
 Most metals from mythic metals are included in the compatability, but needs reworking to include proper stats.
 
