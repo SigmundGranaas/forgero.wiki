@@ -38,6 +38,7 @@ I have considered creating systems that allows you to bypass this, but it is ver
 To get started check out the [Examble Forgero mod for Fabric](https://github.com/SigmundGranaas/forgero-example-datapack)
 
 ## Possibilities
+The packages makes it possible to define new resources, attach properties to them, and define relationships between them. The available content from Forgero is not the only thing that is possible to create with the package system. The concept of schematic and how they are combined with materials to form parts is created because this is an intuitive way of combining 
 
 ## Organizing content
 
