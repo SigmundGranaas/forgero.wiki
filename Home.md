@@ -8,6 +8,10 @@ Forgero is split into two parts: the core, and the content. Content in Forgero i
 To read more which content modules are available in Forgero go here: [Content Modules](https://github.com/SigmundGranaas/forgero/wiki/Content-Modules)
 
 ## Packs
+All Forgero content is organized into packs. These modules makes it easy to maintain and control which content is available in game, and which content should be disabled. All packs are completely data-driven, so it's possible to extend this system by providing your own content packs. Forgero will automatically register and handle packs it finds.
+
+If you want to learn how the packs work, and how you can create your own, head over to: [Packs](https://github.com/SigmundGranaas/forgero/wiki/Packs)
+
 
 ## Property system
 
