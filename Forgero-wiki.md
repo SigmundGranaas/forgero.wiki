@@ -1,1 +1,3 @@
-Welcome to the forgero wiki!
+Forgero is a mod for breathing new life into Minecraft's tool and equipment systems. It introduces several new features and concepts, like an expansive upgrade system, composable tools, as well as many new and unique parts. The mod relies heavily on exploration to find the components necessary for you to improve and create better gear.
+
+This wiki covers the technical aspect of the mod, and how it can be expended to include more content.
