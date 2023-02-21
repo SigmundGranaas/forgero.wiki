@@ -14,7 +14,7 @@ Attributes can be calculated individually, but often needs to be pooled together
 #### Rarity
 Attribute for keeping track the value of any given resource. Often used to decide where different components should be spawned in the world, as well as a measure of how good your part/tool is.
 
-#### Durability | Attack damage | Mining speed | Attack damage | Mining level
+#### Durability | Attack damage | Mining speed | Attack speed | Mining level
 Exactly the same as in Minecraft
 
 
