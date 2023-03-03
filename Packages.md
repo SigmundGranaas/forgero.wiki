@@ -38,10 +38,21 @@ I have considered creating systems that allows you to bypass this, but it is ver
 To get started check out the [Examble Forgero mod for Fabric](https://github.com/SigmundGranaas/forgero-example-datapack)
 
 ## Possibilities
-The packages makes it possible to define new resources, attach properties to them, and define relationships between them. The available content from Forgero is not the only thing that is possible to create with the package system. The concept of schematic and how they are combined with materials to form parts is created because it is an intuitive way of combining a resource with a template to create different parts with unique attributes. Changing the system to use casts, would work just as well, but it needs configuration. 
+The packages makes it possible to define new resources, attach properties to them, and define relationships between them. The available content from Forgero is not the only thing that is possible to create with the package system. The concept of schematic and how they are combined with materials to form parts is created because it is an intuitive way of combining a resource with a template to create different parts with unique attributes. Changing the system to use casts, would work just as well, but it needs configuration.
 
-## Organizing content
+### Type inflation
 
-### Available content
+### Hosts
 
-## Conventions
+### Generating content
+
+### Constructs
+
+## Content
+
+### Conventions
+
+#### Organizing content
+
+
+
