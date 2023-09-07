@@ -11,7 +11,8 @@ Adds redstone materials for tools
 
 ### Better end (WIP, Joris)
 
-### Bettern nether (WIP, Joris)
+### Better nether 
+Metals and their respective tools are included
 
 ## Mod integrations
 Forgero also integrates with mods that change gameplay elements of Minecraft, to better take advantage of the properties available on tools.
