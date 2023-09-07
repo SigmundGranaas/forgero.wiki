@@ -28,7 +28,9 @@ At it's core, Forgero is a standalone resource processing system. This system is
 
 To learn more about the inner workings of Forgero, head over to: [Resource Engine](https://github.com/SigmundGranaas/forgero/wiki/Resource-Engine)
 
-## Other systems
+### ## AFTER THIS POINT EVERYTHING IS WIP
+
+## Other systems 
 There are several other smaller systems baked into Forgero, aimed at improving the gameplay experience or adding new types of progression connected to your equipment.
 
 ### Souls system
@@ -39,7 +41,7 @@ Conditions are unique effects that can be applied to components like schematics,
 
 To learn more about how to create conditions, head over to: [Conditions](https://github.com/SigmundGranaas/forgero/wiki/Conditions)
 
-### Gems
+### Gems 
 Gems are levelable components that can be used as upgrades. Gems are the highest tiers of upgrades and can seriously affect how good your equipment is. The effects of gems are generally multiplied by their level, so continuing to level a gem will only make its effect. Gems are intended to be used late game to continue improving gear when there aren't a lot of additional parts available.
 
 Gems will be overhauled in the 0.11 update to make them more consitent and interesting to play with.
