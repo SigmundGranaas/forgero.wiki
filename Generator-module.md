@@ -65,3 +65,35 @@ system will throw errors if it finds duplicate identifiers.
 ${tool} and ${material.name} are variables that will be replaced with the string based operations on variables. The
 syntax is
 `${variable_name.operation}`. If there is no operation, the variable will use the `toString()` method on the variable.
+
+### Registering variables and operations
+
+Variable converters and operations can be registered via code.
+Here's an example of how Forgero registers its own variables and operations:
+
+```java
+private void register(){
+		Function<State, String> idConverter=s->StateService.INSTANCE.getMapper().stateToContainer(s.identifier()).toString();
+
+		Function<State, String> tagOrItem=(state)->Registry.ITEM.get(StateService.INSTANCE.getMapper().stateToContainer(state.identifier()))==Items.AIR?"tag":"item";
+		Function<State, String> material=(state)->state instanceof MaterialBased based?based.baseMaterial().name():"";
+
+		var factory=new OperationFactory<>(State.class);
+
+		operation("forgero:state_name","name",factory.build(Identifiable::name));
+		operation("forgero:state_namespace","namespace",factory.build(Identifiable::nameSpace));
+		operation("forgero:state_material","material",factory.build(material));
+		operation("forgero:state_identifier","identifier",factory.build(idConverter));
+		operation("forgero:state_identifier","id",factory.build(idConverter));
+		operation("forgero:tag_or_item","tagOrItem",factory.build(tagOrItem));
+
+		Function<String, List<State>>stateFinder=(type)->ForgeroStateRegistry.TREE.find(Type.of(type))
+		.map(node->node.getResources(State.class))
+		.orElse(ImmutableList.<State>builder()
+		.build());
+
+		ForgeroTypeVariableConverter typeConverter=new ForgeroTypeVariableConverter(stateFinder);
+
+		variableConverter("forgero:type_converter",typeConverter);
+		}
+```
