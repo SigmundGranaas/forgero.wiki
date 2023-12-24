@@ -1,0 +1,4 @@
+Forgero uses [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) for configuration.
+To access the config screen in game, install both [YACL](https://modrinth.com/mod/yacl) and [Mod Menu](https://modrinth.com/mod/modmenu) and click the [config button](https://github.com/TerraformersMC/ModMenu/wiki/Mods-Screen#configuration).
+
+YACL is optional. If you don't need a config GUI, you aren't required to install YACL. The config file is handled by a custom system in Forgero and doesn't have any dependencies. To edit the config file, go to `/config/forgero_settings.json` and restart the game to apply your changes.
