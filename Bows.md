@@ -4,7 +4,6 @@ Forgero supports custom bows and arrow! Bows and arrows can be crafted using mos
 looks and attributes.
 
 ## Bows
-
 Forgero bows are craftable using all wood and metals available in the game. Bows have reinforcement, grip and dye
 upgrade
 slots which makes it possible to customise them to your liking. Reinforcement and grip upgrades will also improve the
@@ -13,8 +12,7 @@ of the bows.
 Different materials and schematics will enhance different attributes which affects different aspects of shooting arrows.
 
 ### Available bow variants
-
-![img.png](bow-variants.png)
+![bow-variants](https://github.com/SigmundGranaas/forgero/assets/46557903/4b6a7f47-7139-4127-aaf5-eb670596c48a)
 
 * **Vanilla**
     * identical to the vanilla bow
@@ -45,7 +43,7 @@ Different materials and schematics will enhance different attributes which affec
 Arrows can be created from a handle/stick, feather and arrow heads. All materials can be used for the handle and arrow
 head.
 
-![Arrow variants](arrow-variants.png)
+![arrow-variants](https://github.com/SigmundGranaas/forgero/assets/46557903/c1d78c4a-1305-49f0-b499-912892da37e7)
 
 * **Vanilla**
     * identical to vanilla variants
@@ -86,35 +84,35 @@ basic variants of arrows and bows.
 ### Bows
 
 To get started with wooden bows, you can craft a simple variant using this recipe
-![img_3.png](simple_bow_recipe.png)
+![simple_bow_recipe](https://github.com/SigmundGranaas/forgero/assets/46557903/afd56a26-6b24-4164-81fa-a6917aeec57d)
 
 Bow limbs can be crafted from 3 materials and a schematic like this:
-![img_4.png](simple_bow_recipe_acacia.png)
+![simple_bow_recipe_acacia](https://github.com/SigmundGranaas/forgero/assets/46557903/4376e843-789f-4a00-888d-0d92d1a1e752)
 
 All bows can be crafted by combining string and bow limbs in the crafting table like this
-![img_5.png](bow_recipe.png)
+![bow_recipe](https://github.com/SigmundGranaas/forgero/assets/46557903/3e4df932-5310-4049-9832-af2fe0a8c085)
 
 ### Arrow
 
 To get started with arrows, you can either use the vanilla arrow, or use this recipe to create normal arrows from a wide
 range of materials.
-![img_1.png](simple_arrow_recipe.png)
+![simple_arrow_recipe](https://github.com/SigmundGranaas/forgero/assets/46557903/6d9cdd52-8487-4eb3-82e8-15cb73cd5c88)
 
 To create a custom arrow head, you need a schematic and any tool materials.
-![img.png](arrow_head_crafting.png)
+![arrow_head_crafting](https://github.com/SigmundGranaas/forgero/assets/46557903/29fc3dd9-78dd-44c0-b330-9366edd4b866)
 
 Mastercrafted, refined and vanilla arrows each have different yields when crafting from arrow heads. Any type of handle
 can be used as the arrow shaft. Vanilla arrow recipes using arrow heads yields 6x arrows while refined yields 4x and
 mastercrafted yields 2x.
-![img_2.png](arrow_recipe.png)
+![arrow_recipe](https://github.com/SigmundGranaas/forgero/assets/46557903/7d6f7fa8-90ca-45c1-bdc4-c7c7d5916bd3)
 
 ### Upgrades
 
 Only the bows have crafting slots at the moment, but we're going to implement arrows with upgradeable heads in the
 future.
 
-![img_6.png](bow_upgrade.png)
+![bow_upgrade](https://github.com/SigmundGranaas/forgero/assets/46557903/ecafe94a-8d27-40ff-8347-320e8663bf98)
 Vanilla, refined and mastercrafted bows all have the same upgrade slots, but the upgrades makes them look different.
-![img_8.png](bow_upgrade_gold.png)
+![bow_upgrade_gold](https://github.com/SigmundGranaas/forgero/assets/46557903/1efc63d0-e20e-45c7-a153-4dca450a80c9)
 Upgrades with metals will increase the draw power, but decrease draw speed. Woods slightly increases draw power, but
 does not decrease draw speed.
