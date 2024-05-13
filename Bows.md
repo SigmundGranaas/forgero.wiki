@@ -1,5 +1,7 @@
 # Bows & arrows
 
+![image](https://github.com/SigmundGranaas/forgero/assets/46557903/5508c88b-e32e-422c-897d-24b4a6a07b23)
+
 Forgero supports custom bows and arrow! Bows and arrows can be crafted using most materials and upgraded to enhance
 looks and attributes.
 
